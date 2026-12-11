@@ -1,0 +1,31 @@
+/* Generated from src/config/business.ts — edit the theme there. */
+@theme {
+  --font-display: "Red Hat Display", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Red Hat Text", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --color-canvas: #081317;
+  --color-surface: #0e1d22;
+  --color-raised: #15292f;
+  --color-ink: #e8f3f2;
+  --color-soft: #a0b7b6;
+  --color-faint: #69817f;
+  --color-line: #cfe5e3;
+  --color-accent: #3ee0c5;
+  --color-accent2: #5aa9ff;
+  --color-accent3: #ffb454;
+  --color-on-accent: #03201b;
+  --color-good: #4fd68f;
+  --color-warn: #ffc14d;
+  --color-bad: #ff6f61;
+
+  --radius-card: 16px;
+  --radius-ctl: 10px;
+  --radius-btn: 10px;
+}
+
+:root {
+  color-scheme: dark;
+  --display-weight: 700;
+  --display-tracking: -0.035em;
+}
