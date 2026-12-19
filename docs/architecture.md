@@ -1,4 +1,4 @@
-# Floodivo — proposed AWS architecture
+# Floodivo: proposed AWS architecture
 
 Floodivo is designed on AWS so large geospatial datasets are processed quickly, risk rankings refresh as new data arrives, and agencies can share a single risk picture securely.
 
@@ -59,16 +59,16 @@ Drafts plain-language situation briefs from approved rankings and field reports 
 
 ## Principles
 
-- **Uncertainty is a feature** — Every ranking shows how confident the model is.
-- **Reproducible rankings** — Versioned inputs mean any past ranking can be explained.
-- **Shared, secure picture** — Agencies share risk information with role-based access.
+- **Uncertainty is a feature**. Every ranking shows how confident the model is.
+- **Reproducible rankings**. Versioned inputs mean any past ranking can be explained.
+- **Shared, secure picture**. Agencies share risk information with role-based access.
 
 ## Safeguards
 
-- **Officials decide** — Floodivo supports preparedness. Warnings, evacuations and response decisions stay with authorised officials.
-- **Uncertainty shown** — Every ranking carries an uncertainty range, wider where data is sparse.
-- **Complements official warnings** — Floodivo does not replace NiMet, NIHSA or state emergency warnings.
-- **Secure sharing** — Role-based access for agencies, encrypted data and full audit trails.
+- **Officials decide**. Floodivo supports preparedness. Warnings, evacuations and response decisions stay with authorised officials.
+- **Uncertainty shown**. Every ranking carries an uncertainty range, wider where data is sparse.
+- **Complements official warnings**. Floodivo does not replace NiMet, NIHSA or state emergency warnings.
+- **Secure sharing**. Role-based access for agencies, encrypted data and full audit trails.
 
 ## MVP scope
 

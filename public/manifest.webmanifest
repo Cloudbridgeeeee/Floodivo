@@ -4,8 +4,8 @@
   "description": "AI flood risk software that combines rainfall forecasts, terrain, drainage maps and past flood reports into location-specific risk rankings, inspection lists and response priorities, with uncertainty shown.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#081317",
-  "theme_color": "#081317",
+  "background_color": "#f2f4f4",
+  "theme_color": "#f2f4f4",
   "icons": [
     {
       "src": "/favicon.svg",

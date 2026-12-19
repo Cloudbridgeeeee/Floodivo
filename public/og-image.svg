@@ -1,15 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <defs>
-    <radialGradient id="r" cx="0.8" cy="0" r="0.9"><stop offset="0" stop-color="#3ee0c5" stop-opacity=".35"/><stop offset="1" stop-color="#081317" stop-opacity="0"/></radialGradient>
-    <radialGradient id="r2" cx="0.05" cy="1" r="0.7"><stop offset="0" stop-color="#5aa9ff" stop-opacity=".25"/><stop offset="1" stop-color="#081317" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="1200" height="630" fill="#081317"/>
-  <rect width="1200" height="630" fill="url(#r)"/>
-  <rect width="1200" height="630" fill="url(#r2)"/>
-  <g transform="translate(80 90) scale(1.4)"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ee0c5"/><stop offset="1" stop-color="#5aa9ff"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="16" fill="url(#g)"/><path d="M12 38c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#ffb454" stroke-width="5" stroke-linecap="round"/><path d="M12 26c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/></g>
-  <text x="190" y="150" font-family="Red Hat Display, sans-serif" font-size="54" font-weight="700" fill="#e8f3f2">Floodivo</text>
-  <text x="80" y="330" font-family="Red Hat Display, sans-serif" font-size="72" font-weight="700" fill="#e8f3f2">Earlier flood signals.</text>
-  <text x="80" y="414" font-family="Red Hat Display, sans-serif" font-size="72" font-weight="700" fill="#e8f3f2">Clearer response</text>
-  <text x="80" y="498" font-family="Red Hat Display, sans-serif" font-size="72" font-weight="700" fill="#e8f3f2">priorities.</text>
-  <text x="80" y="560" font-family="monospace" font-size="24" fill="#3ee0c5" letter-spacing="4">AI  ·  CLIMATETECH  ·  DISASTER MANAGEMENT</text>
+  <rect width="1200" height="630" fill="#f2f4f4"/>
+  <rect x="770" y="0" width="430" height="630" fill="#0d3b66"/>
+  <g transform="translate(80 78) scale(0.9)"><rect x="4" y="4" width="56" height="56" rx="16" fill="#0d3b66" /><path d="M12 38c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#f4a259" stroke-width="5" stroke-linecap="round" /><path d="M12 26c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#f2f4f4" stroke-opacity=".8" stroke-width="4" stroke-linecap="round" /></g>
+  <text x="152" y="122" font-family="Albert Sans, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#091624" letter-spacing="-1">Floodivo</text>
+  <text x="80" y="300" font-family="Albert Sans, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#091624" letter-spacing="-2">See where flood</text>
+  <text x="80" y="376" font-family="Albert Sans, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#091624" letter-spacing="-2">preparation needs to</text>
+  <text x="80" y="452" font-family="Albert Sans, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#091624" letter-spacing="-2">happen first.</text>
+  <rect x="80" y="498" width="160" height="6" rx="3" fill="#f4a259"/>
+  <g transform="translate(820 150) scale(3.2)"><rect x="4" y="4" width="56" height="56" rx="16" fill="#f4a259" /><path d="M12 38c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#f2f4f4" stroke-width="5" stroke-linecap="round" /><path d="M12 26c6-8 10-8 16 0s10 8 16 0 8-8 10-6" fill="none" stroke="#0d3b66" stroke-opacity=".8" stroke-width="4" stroke-linecap="round" /></g>
+  <text x="820" y="420" font-family="Albert Sans, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f2f4f4" fill-opacity=".85">Earlier flood signals.</text>
+  <text x="820" y="454" font-family="Albert Sans, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f2f4f4" fill-opacity=".85">Clearer response</text>
+  <text x="820" y="488" font-family="Albert Sans, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f2f4f4" fill-opacity=".85">priorities.</text>
 </svg>
